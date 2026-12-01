@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brasa &amp; Sabor · Comida rápida y parrilla</title>
+  <meta name="description" content="Demostración de página para restaurante: menú por categorías, pedido en línea para domicilio o recoger.">
+  <meta name="theme-color" content="#17120F">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="g-hamburguesa"><path d="M4 10a8 6 0 0 1 16 0z"/><path d="M3 13h18"/><path d="M4 16h16"/><path d="M5 16c0 3 2 4 4 4h6c2 0 4-1 4-4"/></g>
+    <g id="g-perro"><path d="M3 15c0-3 3-5 9-5s9 2 9 5-3 4-9 4-9-1-9-4z"/><path d="M5 13c3-2 5 1 7-1s4 1 7-1"/></g>
+    <g id="g-papas"><path d="M6 10h12l-1.5 10h-9z"/><path d="M8 10 7 4M11 10V3M14 10l1-6M17 10l1-4"/></g>
+    <g id="g-parrilla"><path d="M4 12h16M6 12v8M18 12v8M8 9c0-2 2-2 2-4M13 9c0-2 2-2 2-4"/></g>
+    <g id="g-vaso"><path d="M7 5h10l-1.5 15h-7z"/><path d="M12 5l2-3M7.5 9h9"/></g>
+    <g id="g-pollo"><path d="M15 3.500a5 5 0 0 1 3.500 8.500l-1.500 1.500-7-7 1.500-1.500A5 5 0 0 1 15 3.500z"/><path d="M10.500 8.500 5 14a2 2 0 1 0 2.800 2.800L9 18.500a2 2 0 1 0 2.800-2.800l1.700-1.700"/></g>
+  </defs>
+</svg>
+
+<div class="demo-bar">
+  <span><b>Página de demostración</b> · menú y precios de ejemplo, no se envía nada</span>
+  <a href="https://angel-automatizaciones.lovable.app/?ref=demo-restaurante" target="_blank" rel="noopener">Quiero una así para mi negocio →</a>
+</div>
+
+<header class="cab">
+  <a class="logo" href="#inicio" aria-label="Brasa y Sabor, inicio">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 3c1 5 8 8 8 15a8 8 0 0 1-16 0c0-3 1.5-4.500 3-6 .5 2 1.500 3 3 3 0-4-1-7 2-12z" fill="currentColor"/></svg>
+    <span>Brasa <i>&amp;</i> Sabor</span>
+  </a>
+  <nav class="nav" aria-label="Principal"><a href="#menu">Menú</a><a href="#como">Cómo pedir</a><a href="#visitanos">Horarios</a></nav>
+  <button class="carrito-btn" id="abrir-lista" type="button" aria-label="Abrir mi pedido">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l1 4H5zM5 8v12h14V8M9 12h6"/></svg>
+    <span>Mi pedido</span><b id="cuenta">0</b>
+  </button>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="hero-txt">
+      <p class="eyebrow">Comida rápida y parrilla · Cali</p>
+      <h1>Hecho al momento, <em>servido caliente</em>.</h1>
+      <p class="lead">Elige del menú, pide desde tu celular y recíbelo en casa o pasa por él. Sin llamadas y sin esperar a que contesten.</p>
+      <div class="hero-acc">
+        <a class="btn" href="#menu">Ver el menú</a>
+        <a class="btn btn-ghost" href="#como">Cómo pedir</a>
+      </div>
+      <ul class="hero-pts"><li>Domicilio o recoger</li><li>Pago al recibir o transferencia</li><li>Pedido confirmado al instante</li></ul>
+    </div>
+    <div class="hero-arte" aria-hidden="true">
+      <div class="plato">
+        <svg viewBox="0 0 24 24" class="burger"><g fill="none" stroke="currentColor" stroke-width=".7" stroke-linecap="round" stroke-linejoin="round"><use href="#g-hamburguesa"/></g></svg>
+      </div>
+      <div class="chip chip-a"><b>~35 min</b><span>Tiempo de ejemplo</span></div>
+      <div class="chip chip-b"><b>Abierto</b><span>12:00 m. a 10:00 p. m.</span></div>
+    </div>
+  </section>
+
+  <section id="menu" class="sec">
+    <div class="sec-cab"><p class="eyebrow">Menú</p><h2>¿Qué se te antoja?</h2><p class="muted">Precios de ejemplo en pesos colombianos.</p></div>
+    <div class="cats" id="cats" role="group" aria-label="Categorías"></div>
+    <div class="menu" id="menu-lista"></div>
+  </section>
+
+  <section id="como" class="sec sec-alt">
+    <div class="sec-cab"><p class="eyebrow">Cómo pedir</p><h2>Tres pasos y a comer</h2></div>
+    <ol class="pasos">
+      <li><b>1</b><h3>Elige</h3><p>Agrega al pedido lo que quieras desde el menú.</p></li>
+      <li><b>2</b><h3>Confirma</h3><p>Domicilio o recoger, tus datos y la forma de pago.</p></li>
+      <li><b>3</b><h3>Recibe</h3><p>Te avisamos cuando salga de cocina. Sin esperar llamadas.</p></li>
+    </ol>
+  </section>
+
+  <section id="visitanos" class="sec">
+    <div class="sec-cab"><p class="eyebrow">Horarios</p><h2>Cuándo y dónde</h2></div>
+    <div class="visita">
+      <div><h3>Horario</h3><ul class="horario"><li><span>Lunes a jueves</span><b>12:00 m. – 9:00 p. m.</b></li><li><span>Viernes a domingo</span><b>12:00 m. – 11:00 p. m.</b></li></ul></div>
+      <div><h3>Dirección</h3><p>Aquí va la dirección real del negocio, con mapa y botón de ruta.</p><p class="muted">Cali, Valle del Cauca</p></div>
+      <div><h3>Contacto</h3><p>Aquí van el WhatsApp y las redes del negocio, con un botón que abre el chat directo.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div><b>Brasa &amp; Sabor</b> es un negocio de ejemplo. Nombre, platos y precios son inventados para mostrar cómo se vería tu página.</div>
+  <a href="https://angel-automatizaciones.lovable.app/?ref=demo-restaurante" target="_blank" rel="noopener">Hecho por Ángel Automatizaciones · Agenda tu asesoría sin costo</a>
+</footer>
+
+<div class="barra-lista" id="barra" hidden>
+  <span id="barra-txt"></span>
+  <button class="btn btn-sm" type="button" id="barra-ver">Ver mi pedido</button>
+</div>
+
+<div class="velo" id="velo" hidden></div>
+<aside class="panel" id="panel" aria-label="Mi pedido" aria-hidden="true" hidden>
+  <div class="panel-cab"><h2>Mi pedido</h2><button type="button" id="cerrar-lista" aria-label="Cerrar">✕</button></div>
+  <div id="panel-cuerpo">
+    <ul class="items" id="items"></ul>
+    <p class="vacio" id="lista-vacia">Todavía no has agregado nada.</p>
+    <form id="form" novalidate hidden>
+      <fieldset class="entrega">
+        <legend>¿Cómo lo quieres?</legend>
+        <label class="radio"><input type="radio" name="entrega" value="domicilio" checked> Domicilio</label>
+        <label class="radio"><input type="radio" name="entrega" value="recoger"> Recoger en el local</label>
+      </fieldset>
+      <label id="l-dir">Dirección de entrega<input id="dir" type="text" maxlength="90" autocomplete="street-address" placeholder="Calle, número, barrio"></label>
+      <label>Nombre<input id="nombre" type="text" maxlength="60" autocomplete="name" placeholder="Tu nombre"></label>
+      <label>Celular<input id="celular" type="tel" inputmode="tel" maxlength="16" autocomplete="tel" placeholder="300 000 0000"></label>
+      <label>Forma de pago
+        <select id="pago"><option value="efectivo">Efectivo al recibir</option><option value="transferencia">Transferencia</option></select>
+      </label>
+      <label>Notas para la cocina (opcional)<input id="notas" type="text" maxlength="120" placeholder="Sin cebolla, salsas aparte…"></label>
+      <div class="resumen">
+        <div><span>Productos</span><b id="sub"></b></div>
+        <div id="fila-dom"><span>Domicilio (ejemplo)</span><b id="dom"></b></div>
+        <div class="tot"><span>Total</span><b id="total"></b></div>
+      </div>
+      <p class="err" id="err" hidden></p>
+      <button class="btn btn-full" type="submit">Hacer pedido de prueba</button>
+      <p class="aviso">Demostración: no se cobra, no se guarda y no se envía ningún dato. Puedes escribir datos inventados.</p>
+    </form>
+  </div>
+  <div class="ok" id="ok" hidden tabindex="-1">
+    <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m7.5 12.5 3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h3 id="ok-t">¡Pedido recibido!</h3>
+    <p id="ok-txt"></p>
+    <p class="muted">Así lo vería tu cliente. En una página real, la cocina recibe el pedido al instante.</p>
+    <button class="btn btn-ghost" id="nueva" type="button">Hacer otro pedido</button>
+  </div>
+</aside>
+
+<script src="js/app.js"></script>
+</body>
+</html>

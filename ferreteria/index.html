@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Torre &amp; Clavo · Ferretería y almacén</title>
+  <meta name="description" content="Demostración de catálogo para ferretería y almacén: busca productos, arma tu lista y pide una cotización en línea.">
+  <meta name="theme-color" content="#F4F2EC">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-tipo="todo">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="g-martillo"><path d="M5 19 13 11"/><path d="M11 6l4-3 5 5-3 4-6-6z"/></g>
+    <g id="g-destornillador"><path d="M4 20l5-5"/><path d="M9 15l7-7 3 3-7 7z"/><path d="M16 8l2-4 2 2-4 2"/></g>
+    <g id="g-taladro"><path d="M3 9h11v5H8l-1 5H5l1-5H3z"/><path d="M14 10h5l2 1-2 1h-5"/></g>
+    <g id="g-llave"><path d="M14.5 6.5a4 4 0 1 0 3 3l-3 .5-1-3z"/><path d="M12 11l-8 8"/></g>
+    <g id="g-cinta"><rect x="4" y="6" width="14" height="12" rx="3"/><circle cx="11" cy="12" r="3"/><path d="M18 14h3v3h-3"/></g>
+    <g id="g-bombillo"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.4.4.5.9.5 1.1h6c0-.2.1-.7.5-1.1A6 6 0 0 0 12 3z"/></g>
+    <g id="g-enchufe"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></g>
+    <g id="g-tubo"><path d="M3 9h12a2 2 0 0 1 2 2v9"/><path d="M3 15h8v5"/><path d="M3 7v10M17 20h4M11 20h4"/></g>
+    <g id="g-grifo"><path d="M4 9h9a3 3 0 0 1 3 3v2M16 14h-2v3M12 9V5h4M9 9v3"/></g>
+    <g id="g-brocha"><rect x="4" y="3" width="14" height="6" rx="1.5"/><path d="M18 6h2v5h-8v4"/><path d="M10 15h4v6h-4z"/></g>
+    <g id="g-balde"><path d="M5 8h14l-1.5 12h-11z"/><path d="M4 8c0-2 3.5-3 8-3s8 1 8 3"/></g>
+    <g id="g-ladrillo"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 10h18M3 15h18M9 5v5M15 10v5M9 15v4"/></g>
+    <g id="g-casco"><path d="M4 16a8 8 0 0 1 16 0z"/><path d="M3 16h18v3H3zM12 8V5"/></g>
+    <g id="g-candado"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g>
+    <g id="g-escalera"><path d="M7 3v18M17 3v18M7 7h10M7 12h10M7 17h10"/></g>
+    <g id="g-olla"><path d="M4 10h16v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM2 10h2M20 10h2M9 7h6"/></g>
+    <g id="g-licuadora"><path d="M7 3h10l-1.5 11h-7zM6 14h12v3H6zM8 17v4h8v-4"/></g>
+    <g id="g-sarten"><circle cx="9" cy="12" r="6"/><path d="M15 12h7"/></g>
+    <g id="g-silla"><path d="M7 3h10v8H7zM6 11h12v3H6zM8 14v7M16 14v7"/></g>
+    <g id="g-lampara"><path d="M8 3h8l3 9H5zM12 12v7M8 21h8"/></g>
+    <g id="g-ventilador"><circle cx="12" cy="10" r="2"/><path d="M12 8c0-4 4-5 5-2.5S14 8 12 8zM14 10c4 0 5 4 2.5 5S14 12 14 10zM10 10c-4 0-5-4-2.5-5S10 8 10 10zM12 13v8M8 21h8"/></g>
+    <g id="g-cobija"><path d="M3 18V8M3 14h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6"/></g>
+    <g id="g-plancha"><path d="M3 17h15a3 3 0 0 0 3-3c0-4-4-6-8-6H8z"/><path d="M3 17v2h18v-2"/></g>
+    <g id="g-termo"><rect x="8" y="6" width="8" height="15" rx="2"/><path d="M9 6V4h6v2M16 10h2v5h-2"/></g>
+    <g id="g-toalla"><rect x="5" y="4" width="14" height="16" rx="1"/><path d="M5 8h14M9 12v6M12 12v6M15 12v6"/></g>
+    <g id="g-platos"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4.5"/></g>
+    <g id="g-caja"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M3 12h18M10 15h4M5 5h14"/></g>
+  </defs>
+</svg>
+
+<div class="demo-bar">
+  <span><b>Página de demostración</b> · productos y precios de ejemplo, no se envía nada</span>
+  <a href="https://angel-automatizaciones.lovable.app/?ref=demo-ferreteria" target="_blank" rel="noopener">Quiero una así para mi negocio →</a>
+</div>
+
+<header class="cab">
+  <a class="logo" href="#inicio" aria-label="Torre y Clavo, inicio">
+    <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M8 11h16M16 11v13M12 24h8" fill="none" stroke="var(--on-acento)" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <span>Torre <i>&amp;</i> Clavo</span>
+  </a>
+  <nav class="nav" aria-label="Principal"><a href="#catalogo">Catálogo</a><a href="#como">Cómo pedir</a><a href="#visitanos">Visítanos</a></nav>
+  <button class="carrito-btn" id="abrir-lista" type="button" aria-label="Abrir mi lista de cotización">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l1 4H5zM5 8v12h14V8M9 12h6"/></svg>
+    <span>Mi lista</span><b id="cuenta">0</b>
+  </button>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="hero-txt">
+      <p class="eyebrow">Ferretería · Almacén · Cali</p>
+      <h1>Todo para tu obra y tu hogar, <em>sin dar vueltas</em>.</h1>
+      <p class="lead">Busca el producto, arma tu lista y pide la cotización desde el celular. Te respondemos con precio y disponibilidad.</p>
+      <div class="selector">
+        <span class="selector-t">¿Qué buscas hoy?</span>
+        <div class="seg" role="group" aria-label="Tipo de producto">
+          <button type="button" data-tipo-btn="ferreteria" aria-pressed="false">Ferretería</button>
+          <button type="button" data-tipo-btn="almacen" aria-pressed="false">Almacén</button>
+          <button type="button" data-tipo-btn="todo" aria-pressed="true">Todo</button>
+        </div>
+      </div>
+      <form class="buscador" id="buscador" role="search">
+        <label class="sr" for="q">Buscar producto</label>
+        <input id="q" type="search" placeholder="Busca: taladro, pintura, ollas…" autocomplete="off">
+        <button class="btn" type="submit">Buscar</button>
+      </form>
+    </div>
+    <div class="hero-arte" aria-hidden="true">
+      <div class="placa">
+        <svg viewBox="0 0 24 24" class="gr"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><use href="#g-martillo"/></g></svg>
+        <svg viewBox="0 0 24 24" class="gr"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><use href="#g-taladro"/></g></svg>
+        <svg viewBox="0 0 24 24" class="gr"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><use href="#g-balde"/></g></svg>
+        <svg viewBox="0 0 24 24" class="gr"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><use href="#g-olla"/></g></svg>
+        <svg viewBox="0 0 24 24" class="gr"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><use href="#g-bombillo"/></g></svg>
+        <svg viewBox="0 0 24 24" class="gr"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><use href="#g-licuadora"/></g></svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalogo" class="sec">
+    <div class="sec-cab">
+      <p class="eyebrow">Catálogo</p>
+      <h2 id="cat-titulo">Productos</h2>
+      <p class="muted">Precios de ejemplo en pesos colombianos. Agrega a tu lista lo que necesites y pide la cotización.</p>
+    </div>
+    <div class="cats" id="cats" role="group" aria-label="Categorías"></div>
+    <p class="cuenta-res" id="cuenta-res" aria-live="polite"></p>
+    <div class="grid-prod" id="productos"></div>
+    <p class="vacio" id="vacio" hidden>No encontramos eso. Prueba con otra palabra o quita el filtro.</p>
+  </section>
+
+  <section id="como" class="sec sec-alt">
+    <div class="sec-cab"><p class="eyebrow">Cómo pedir</p><h2>Tres pasos y listo</h2></div>
+    <ol class="pasos">
+      <li><b>1</b><h3>Arma tu lista</h3><p>Busca por nombre o categoría y toca “Agregar”.</p></li>
+      <li><b>2</b><h3>Pide la cotización</h3><p>Déjanos tu nombre y celular. No necesitas cuenta ni tarjeta.</p></li>
+      <li><b>3</b><h3>Te respondemos</h3><p>Te confirmamos precio, disponibilidad y si prefieres recoger o domicilio.</p></li>
+    </ol>
+  </section>
+
+  <section id="visitanos" class="sec">
+    <div class="sec-cab"><p class="eyebrow">Visítanos</p><h2>Pasa por el almacén</h2></div>
+    <div class="visita">
+      <div><h3>Horario</h3>
+        <ul class="horario"><li><span>Lunes a sábado</span><b>7:30 a. m. – 6:00 p. m.</b></li><li><span>Domingos y festivos</span><b>8:00 a. m. – 1:00 p. m.</b></li></ul></div>
+      <div><h3>Dirección</h3><p>Aquí va la dirección real del negocio, con mapa y botón de ruta.</p><p class="muted">Cali, Valle del Cauca</p></div>
+      <div><h3>Contacto</h3><p>Aquí van el WhatsApp y las redes del negocio, con un botón que abre el chat directo.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div><b>Torre &amp; Clavo</b> es un negocio de ejemplo. Nombre, productos y precios son inventados para mostrar cómo se vería tu página.</div>
+  <a href="https://angel-automatizaciones.lovable.app/?ref=demo-ferreteria" target="_blank" rel="noopener">Hecho por Ángel Automatizaciones · Agenda tu asesoría sin costo</a>
+</footer>
+
+<div class="barra-lista" id="barra" hidden>
+  <span id="barra-txt"></span>
+  <button class="btn btn-sm" type="button" id="barra-ver">Ver mi lista</button>
+</div>
+
+<div class="velo" id="velo" hidden></div>
+<aside class="panel" id="panel" aria-label="Mi lista de cotización" aria-hidden="true" hidden>
+  <div class="panel-cab"><h2>Mi lista</h2><button type="button" id="cerrar-lista" aria-label="Cerrar">✕</button></div>
+  <div id="panel-cuerpo">
+    <ul class="items" id="items"></ul>
+    <p class="vacio" id="lista-vacia">Todavía no has agregado productos.</p>
+    <div class="total" id="total-fila" hidden><span>Total aproximado</span><b id="total"></b></div>
+    <form id="form" novalidate hidden>
+      <label>Nombre<input id="nombre" type="text" maxlength="60" autocomplete="name" placeholder="Tu nombre"></label>
+      <label>Celular<input id="celular" type="tel" inputmode="tel" maxlength="16" autocomplete="tel" placeholder="300 000 0000"></label>
+      <p class="err" id="err" hidden></p>
+      <button class="btn btn-full" type="submit">Pedir cotización de prueba</button>
+      <p class="aviso">Demostración: no se guarda ni se envía ningún dato. Puedes escribir datos inventados.</p>
+    </form>
+  </div>
+  <div class="ok" id="ok" hidden tabindex="-1">
+    <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m7.5 12.5 3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h3>¡Solicitud enviada!</h3>
+    <p id="ok-txt"></p>
+    <p class="muted">Así lo vería tu cliente. En una página real, el negocio recibe el aviso al instante.</p>
+    <button class="btn btn-ghost" id="nueva" type="button">Empezar otra lista</button>
+  </div>
+</aside>
+
+<script src="js/app.js"></script>
+</body>
+</html>
